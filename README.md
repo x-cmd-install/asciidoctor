@@ -37,7 +37,7 @@ Total: **64,747** lines of code across **282** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,229 · **Forks**: 850 · **Open issues**: 2,913 · **Contributors**: 223
+- **Stars**: 5,228 · **Forks**: 850 · **Open issues**: 2,913 · **Contributors**: 223
 
 ## Totals (cumulative)
 
@@ -47,31 +47,12 @@ Total: **64,747** lines of code across **282** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 4 | 3 | 3 | 2 | 32 |
-| last60d | 2026-09-30 | 0 | 15 | 5 | 11 | 6 | 113 |
-| 90d | 2026-08-31 | 0 | 15 | 7 | 11 | 8 | 114 |
-| last180d | 2026-06-02 | 0 | 18 | 9 | 15 | 11 | 115 |
-| 360d | 2025-12-04 | 0 | 25 | 11 | 33 | 13 | 130 |
-| last720d | 2024-12-09 | 3 | 57 | 14 | 83 | 22 | 236 |
-
-## Distribution status
-
-Reported by **145** distros on [repology.org](https://repology.org/project/asciidoctor). **71** are ✅ on the latest upstream release, **66** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.0.26` | ✅ latest |
-| Debian 14 | `2.0.26` | ✅ latest |
-| Debian 13 | `2.0.23` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.0.26` | ✅ latest |
-| Ubuntu 24.04 LTS | `2.0.20` | ⚠️ outdated |
-| Arch | `2.0.26` | ✅ latest |
-| Homebrew | `2.0.26` | ✅ latest |
-| Fedora rawhide | `2.0.26` | ✅ latest |
-| Nix unstable | `2.0.26` | ✅ latest |
-| Void | `2.0.26` | ✅ latest |
-| Alpine edge | `2.0.26` | ✅ latest |
-| openSUSE Tumbleweed | `2.0.23` | ⚠️ outdated |
+| 30d | 2026-10-31 | 0 | 4 | 3 | 3 | 1 | 0 |
+| last60d | 2026-10-01 | 0 | 15 | 5 | 11 | 6 | 0 |
+| 90d | 2026-09-01 | 0 | 15 | 7 | 11 | 8 | 0 |
+| last180d | 2026-06-03 | 0 | 18 | 9 | 15 | 11 | 0 |
+| 360d | 2025-12-05 | 0 | 25 | 11 | 33 | 13 | 0 |
+| last720d | 2024-12-10 | 3 | 57 | 14 | 82 | 22 | 236 |
 
 ## Improve this data
 
@@ -82,4 +63,4 @@ Install metadata for asciidoctor lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:07:14Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:17:51Z._

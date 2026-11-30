@@ -37,7 +37,7 @@ x install asciidoctor
 
 ## 流行度
 
-- **Star**: 5,229 · **Fork**: 850 · **开放 issue**: 2,913 · **贡献者**: 223
+- **Star**: 5,228 · **Fork**: 850 · **开放 issue**: 2,913 · **贡献者**: 223
 
 ## 累计统计
 
@@ -47,31 +47,12 @@ x install asciidoctor
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 4 | 3 | 3 | 2 | 32 |
-| last60d | 2026-09-30 | 0 | 15 | 5 | 11 | 6 | 113 |
-| 90d | 2026-08-31 | 0 | 15 | 7 | 11 | 8 | 114 |
-| last180d | 2026-06-02 | 0 | 18 | 9 | 15 | 11 | 115 |
-| 360d | 2025-12-04 | 0 | 25 | 11 | 33 | 13 | 130 |
-| last720d | 2024-12-09 | 3 | 57 | 14 | 83 | 22 | 236 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/asciidoctor) 上共有 **145** 个发行版报告此项目。**71** 个 ✅ 已是最新上游版本，**66** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.0.26` | ✅ latest |
-| Debian 14 | `2.0.26` | ✅ latest |
-| Debian 13 | `2.0.23` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.0.26` | ✅ latest |
-| Ubuntu 24.04 LTS | `2.0.20` | ⚠️ outdated |
-| Arch | `2.0.26` | ✅ latest |
-| Homebrew | `2.0.26` | ✅ latest |
-| Fedora rawhide | `2.0.26` | ✅ latest |
-| Nix unstable | `2.0.26` | ✅ latest |
-| Void | `2.0.26` | ✅ latest |
-| Alpine edge | `2.0.26` | ✅ latest |
-| openSUSE Tumbleweed | `2.0.23` | ⚠️ outdated |
+| 30d | 2026-10-31 | 0 | 4 | 3 | 3 | 1 | 0 |
+| last60d | 2026-10-01 | 0 | 15 | 5 | 11 | 6 | 0 |
+| 90d | 2026-09-01 | 0 | 15 | 7 | 11 | 8 | 0 |
+| last180d | 2026-06-03 | 0 | 18 | 9 | 15 | 11 | 0 |
+| 360d | 2025-12-05 | 0 | 25 | 11 | 33 | 13 | 0 |
+| last720d | 2024-12-10 | 3 | 57 | 14 | 82 | 22 | 236 |
 
 ## 改进这些数据
 
@@ -82,4 +63,4 @@ asciidoctor 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:07:15Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T08:17:52Z._
