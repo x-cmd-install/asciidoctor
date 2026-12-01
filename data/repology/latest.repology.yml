@@ -1,15 +1,30 @@
-- repo: nix_unstable
+- repo: rubygems
   srcname: asciidoctor
   visiblename: asciidoctor
   version: 2.0.26
   origversion: null
   status: newest
-  summary: Faster Asciidoc processor written in Ruby
-  maintainers:
-    - yacine.hmito@gmail.com
-    - nixpkgs@nicknovitski.com
+- repo: wikidata
+  srcname: Q56876407
+  visiblename: Asciidoctor
+  version: 2.0.26
+  origversion: null
+  status: newest
+  summary: Asciidoc format converter
   licenses:
-    - MIT
+    - MIT License
+- repo: aosc
+  srcname: app-doc/asciidoctor
+  binname: asciidoctor
+  visiblename: asciidoctor
+  version: 2.0.26
+  origversion: null
+  status: newest
+  summary: An implementation of AsciiDoc in Ruby
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - doc
 - repo: adelie_current
   subrepo: system
   srcname: asciidoctor
@@ -30,19 +45,6 @@
   origversion: null
   status: newest
   summary: A fast text processor and publishing toolchain for converting AsciiDoc content to HTML 5, DocBook 5, and other formats.
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: main
-  srcname: asciidoctor
-  binname: asciidoctor
-  visiblename: asciidoctor
-  version: 2.0.18
-  origversion: 2.0.18-r0
-  status: outdated
-  summary: Converter for AsciiDoc to HTML5, DocBook 5 (or 4.5) and other formats
-  maintainers:
-    - ncopa@alpinelinux.org
   licenses:
     - MIT
 - repo: alpine_3_18
@@ -110,16 +112,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: starkos
-  subrepo: main
-  srcname: asciidoctor
-  visiblename: asciidoctor
-  version: 2.0.26
-  origversion: 2.0.26-1
-  status: newest
-  summary: An implementation of AsciiDoc in Ruby
-  maintainers:
-    - starkos@disroot.org
 - repo: alpine_3_23
   subrepo: main
   srcname: asciidoctor
@@ -193,18 +185,6 @@
     - MIT
   categories:
     - Documentation
-- repo: aosc
-  srcname: app-doc/asciidoctor
-  binname: asciidoctor
-  visiblename: asciidoctor
-  version: 2.0.26
-  origversion: null
-  status: newest
-  summary: An implementation of AsciiDoc in Ruby
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - doc
 - repo: apertis_v2023
   subrepo: v2023/development
   srcname: asciidoctor
@@ -601,21 +581,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-text
-- repo: fedora_39
-  subrepo: release
-  srcname: rubygem-asciidoctor
-  binnames:
-    - rubygem-asciidoctor
-    - rubygem-asciidoctor-doc
-  visiblename: rubygem-asciidoctor
-  version: 2.0.20
-  origversion: 2.0.20-3.fc39
-  status: outdated
-  summary: A fast, open source AsciiDoc implementation in Ruby
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: rubygem-asciidoctor
@@ -662,21 +627,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: updates
-  srcname: rubygem-asciidoctor
-  binnames:
-    - rubygem-asciidoctor
-    - rubygem-asciidoctor-doc
-  visiblename: rubygem-asciidoctor
-  version: 2.0.26
-  origversion: 2.0.26-1.fc43
-  status: newest
-  summary: A fast, open source AsciiDoc implementation in Ruby
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: release
   srcname: rubygem-asciidoctor
   binnames:
@@ -686,6 +636,21 @@
   version: 2.0.20
   origversion: 2.0.20-10.fc43
   status: legacy
+  summary: A fast, open source AsciiDoc implementation in Ruby
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: updates
+  srcname: rubygem-asciidoctor
+  binnames:
+    - rubygem-asciidoctor
+    - rubygem-asciidoctor-doc
+  visiblename: rubygem-asciidoctor
+  version: 2.0.26
+  origversion: 2.0.26-1.fc43
+  status: newest
   summary: A fast, open source AsciiDoc implementation in Ruby
   licenses:
     - MIT
@@ -1151,6 +1116,20 @@
     - nixpkgs@nicknovitski.com
   licenses:
     - MIT
+- repo: openeuler_24_09
+  srcname: rubygem-asciidoctor
+  binnames:
+    - rubygem-asciidoctor
+    - rubygem-asciidoctor-help
+  visiblename: rubygem-asciidoctor
+  version: 2.0.18
+  origversion: 2.0.18-1.oe2409
+  status: outdated
+  summary: An implementation of the AsciiDoc text processor and publishing
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: nix_stable_26_05
   srcname: asciidoctor-with-extensions
   visiblename: asciidoctor
@@ -1160,6 +1139,18 @@
   summary: Faster Asciidoc processor written in Ruby, with many extensions enabled
   maintainers:
     - me@doronbehar.com
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: asciidoctor
+  visiblename: asciidoctor
+  version: 2.0.26
+  origversion: null
+  status: newest
+  summary: Faster Asciidoc processor written in Ruby
+  maintainers:
+    - yacine.hmito@gmail.com
+    - nixpkgs@nicknovitski.com
   licenses:
     - MIT
 - repo: nix_unstable
@@ -1277,20 +1268,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: openeuler_24_09
-  srcname: rubygem-asciidoctor
-  binnames:
-    - rubygem-asciidoctor
-    - rubygem-asciidoctor-help
-  visiblename: rubygem-asciidoctor
-  version: 2.0.18
-  origversion: 2.0.18-1.oe2409
-  status: outdated
-  summary: An implementation of the AsciiDoc text processor and publishing
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: openeuler_25_03
   srcname: rubygem-asciidoctor
   binnames:
@@ -1353,6 +1330,16 @@
     - GPLv2+
   categories:
     - Publishing
+- repo: vylen
+  subrepo: extra
+  srcname: asciidoctor
+  visiblename: asciidoctor
+  version: 2.0.26
+  origversion: 2.0.26-1
+  status: newest
+  summary: An implementation of AsciiDoc in Ruby
+  maintainers:
+    - wonkru-dev@proton.me
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: asciidoctor
@@ -1438,7 +1425,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: asciidoctor
   binnames:
     - ruby-asciidoctor
@@ -1455,7 +1442,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: asciidoctor
   binnames:
     - ruby-asciidoctor
@@ -1658,12 +1645,6 @@
     - MIT
   categories:
     - Development/Ruby
-- repo: rubygems
-  srcname: asciidoctor
-  visiblename: asciidoctor
-  version: 2.0.26
-  origversion: null
-  status: newest
 - repo: side
   srcname: databuild/asciidoctor
   visiblename: asciidoctor
@@ -1699,6 +1680,16 @@
     - kerilk@spack
   licenses:
     - MIT
+- repo: starkos
+  subrepo: main
+  srcname: asciidoctor
+  visiblename: asciidoctor
+  version: 2.0.26
+  origversion: 2.0.26-1
+  status: newest
+  summary: An implementation of AsciiDoc in Ruby
+  maintainers:
+    - starkos@disroot.org
 - repo: t2
   srcname: asciidoctor
   visiblename: asciidoctor
@@ -1919,22 +1910,3 @@
     - orphan@voidlinux.org
   licenses:
     - MIT
-- repo: vylen
-  subrepo: extra
-  srcname: asciidoctor
-  visiblename: asciidoctor
-  version: 2.0.26
-  origversion: 2.0.26-1
-  status: newest
-  summary: An implementation of AsciiDoc in Ruby
-  maintainers:
-    - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q56876407
-  visiblename: Asciidoctor
-  version: 2.0.26
-  origversion: null
-  status: newest
-  summary: Asciidoc format converter
-  licenses:
-    - MIT License
