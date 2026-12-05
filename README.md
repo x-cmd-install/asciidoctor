@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,229 · **Forks**: 849 · **Open issues**: 2,913 · **Contributors**: 224
+- **Stars**: 5,228 · **Forks**: 849 · **Open issues**: 2,913 · **Contributors**: 224
 
 ## Totals (cumulative)
 
@@ -57,31 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 5 | 3 | 2 | 1 | 27 |
-| last60d | 2026-10-05 | 0 | 16 | 5 | 11 | 6 | 114 |
-| 90d | 2026-09-05 | 0 | 16 | 7 | 11 | 8 | 114 |
-| last180d | 2026-06-07 | 0 | 19 | 9 | 14 | 11 | 116 |
-| 360d | 2025-12-09 | 0 | 23 | 11 | 28 | 13 | 131 |
-| last720d | 2024-12-14 | 3 | 58 | 14 | 82 | 22 | 237 |
-
-## Distribution status
-
-Reported by **143** distros on [repology.org](https://repology.org/project/asciidoctor). **72** are ✅ on the latest upstream release, **63** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.0.26` | ✅ latest |
-| Debian 14 | `2.0.26` | ✅ latest |
-| Debian 13 | `2.0.23` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.0.26` | ✅ latest |
-| Ubuntu 24.04 LTS | `2.0.20` | ⚠️ outdated |
-| Arch | `2.0.26` | ✅ latest |
-| Homebrew | `2.0.26` | ✅ latest |
-| Fedora rawhide | `2.0.26` | ✅ latest |
-| Nix unstable | `2.0.26` | ✅ latest |
-| Void | `2.0.26` | ✅ latest |
-| Alpine edge | `2.0.26` | ✅ latest |
-| openSUSE Tumbleweed | `2.0.23` | ⚠️ outdated |
+| 30d | 2026-11-05 | 0 | 4 | 3 | 2 | 1 | 27 |
+| last60d | 2026-10-06 | 0 | 16 | 5 | 11 | 6 | 114 |
+| 90d | 2026-09-06 | 0 | 16 | 7 | 11 | 8 | 114 |
+| last180d | 2026-06-08 | 0 | 18 | 9 | 14 | 11 | 116 |
+| 360d | 2025-12-10 | 0 | 23 | 11 | 28 | 13 | 131 |
+| last720d | 2024-12-15 | 3 | 58 | 14 | 82 | 22 | 237 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for asciidoctor lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:56:11Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:28:29Z._
