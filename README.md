@@ -14,11 +14,11 @@ x install asciidoctor
 
 ## Code insight
 
-Total: **64,769** lines of code across **282** files in the top 5 languages.
+Total: **64,785** lines of code across **282** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 48,587 | 5,698 | 7,035 | 87 |
+| Ruby | 48,603 | 5,698 | 7,037 | 87 |
 | AsciiDoc | 11,944 | 446 | 3,946 | 177 |
 | Css | 2,625 | 8 | 474 | 6 |
 | Gherkin | 1,200 | 13 | 227 | 4 |
@@ -43,26 +43,45 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.0.26` (2025-10-24)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
-- **Stars**: 5,228 · **Forks**: 849 · **Open issues**: 2,917 · **Contributors**: 224
+- **Stars**: 5,229 · **Forks**: 851 · **Open issues**: 2,920 · **Contributors**: 224
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 1599 · **Open PRs**: 51 · **Closed issues**: 2324 · **Open issues**: 593 · **Commits**: 5922
+- **Releases**: 54 · **Merged PRs**: 1599 · **Open PRs**: 52 · **Closed issues**: 2324 · **Open issues**: 596 · **Commits**: 5923
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 2 | 2 | 3 | 2 | 15 |
-| last60d | 2026-10-17 | 0 | 17 | 5 | 13 | 8 | 72 |
-| 90d | 2026-09-17 | 0 | 17 | 7 | 14 | 10 | 117 |
-| last180d | 2026-06-19 | 0 | 19 | 8 | 17 | 12 | 119 |
-| 360d | 2025-12-21 | 0 | 24 | 11 | 29 | 15 | 134 |
-| last720d | 2024-12-26 | 3 | 59 | 14 | 84 | 23 | 240 |
+| 30d | 2026-11-17 | 0 | 2 | 3 | 3 | 4 | 16 |
+| last60d | 2026-10-18 | 0 | 16 | 6 | 13 | 10 | 73 |
+| 90d | 2026-09-18 | 0 | 17 | 8 | 14 | 12 | 118 |
+| last180d | 2026-06-20 | 0 | 19 | 9 | 17 | 14 | 120 |
+| 360d | 2025-12-22 | 0 | 24 | 12 | 29 | 17 | 135 |
+| last720d | 2024-12-27 | 3 | 59 | 15 | 84 | 25 | 241 |
+
+## Distribution status
+
+Reported by **144** distros on [repology.org](https://repology.org/project/asciidoctor). **74** are ✅ on the latest upstream release, **62** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.0.26` | ✅ latest |
+| Debian 14 | `2.0.26` | ✅ latest |
+| Debian 13 | `2.0.23` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.0.26` | ✅ latest |
+| Ubuntu 24.04 LTS | `2.0.20` | ⚠️ outdated |
+| Arch | `2.0.26` | ✅ latest |
+| Homebrew | `2.0.26` | ✅ latest |
+| Fedora rawhide | `2.0.26` | ✅ latest |
+| Nix unstable | `2.0.26` | ✅ latest |
+| Void | `2.0.26` | ✅ latest |
+| Alpine edge | `2.0.26` | ✅ latest |
+| openSUSE Tumbleweed | `2.0.23` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for asciidoctor lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:16:17Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:40:39Z._
