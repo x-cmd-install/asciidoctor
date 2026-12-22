@@ -14,12 +14,12 @@ x install asciidoctor
 
 ## Code insight
 
-Total: **64,837** lines of code across **282** files in the top 5 languages.
+Total: **64,904** lines of code across **282** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 48,652 | 5,702 | 7,041 | 87 |
-| AsciiDoc | 11,947 | 446 | 3,946 | 177 |
+| Ruby | 48,709 | 5,702 | 7,052 | 87 |
+| AsciiDoc | 11,957 | 446 | 3,951 | 177 |
 | Css | 2,625 | 8 | 474 | 6 |
 | Gherkin | 1,200 | 13 | 227 | 4 |
 | Rakefile | 118 | 14 | 17 | 8 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,230 · **Forks**: 853 · **Open issues**: 2,921 · **Contributors**: 227
+- **Stars**: 5,231 · **Forks**: 855 · **Open issues**: 2,922 · **Contributors**: 228
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 1602 · **Open PRs**: 53 · **Closed issues**: 2327 · **Open issues**: 594 · **Commits**: 5937
+- **Releases**: 54 · **Merged PRs**: 1604 · **Open PRs**: 53 · **Closed issues**: 2329 · **Open issues**: 593 · **Commits**: 5940
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 5 | 4 | 6 | 2 | 21 |
-| last60d | 2026-10-22 | 0 | 14 | 6 | 10 | 7 | 55 |
-| 90d | 2026-09-22 | 0 | 20 | 9 | 17 | 10 | 132 |
-| last180d | 2026-06-24 | 0 | 22 | 9 | 20 | 11 | 134 |
-| 360d | 2025-12-26 | 0 | 27 | 13 | 32 | 15 | 149 |
-| last720d | 2024-12-31 | 3 | 62 | 16 | 87 | 23 | 255 |
+| 30d | 2026-11-22 | 0 | 7 | 4 | 6 | 3 | 24 |
+| last60d | 2026-10-23 | 0 | 15 | 6 | 11 | 7 | 58 |
+| 90d | 2026-09-23 | 0 | 22 | 9 | 18 | 10 | 135 |
+| last180d | 2026-06-25 | 0 | 24 | 9 | 21 | 11 | 137 |
+| 360d | 2025-12-27 | 0 | 29 | 13 | 33 | 15 | 152 |
+| last720d | 2025-01-01 | 3 | 64 | 16 | 88 | 23 | 258 |
 
 ## Distribution status
 
@@ -92,4 +92,4 @@ Install metadata for asciidoctor lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:15:47Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:31:37Z._
