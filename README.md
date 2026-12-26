@@ -43,45 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.0.26` (2025-10-24)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 5,231 · **Forks**: 856 · **Open issues**: 2,922 · **Contributors**: 228
+- **Stars**: 5,230 · **Forks**: 856 · **Open issues**: 2,922 · **Contributors**: 228
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 1604 · **Open PRs**: 54 · **Closed issues**: 2332 · **Open issues**: 590 · **Commits**: 5943
+- **Releases**: 54 · **Merged PRs**: 1604 · **Open PRs**: 54 · **Closed issues**: 2332 · **Open issues**: 590 · **Commits**: 5944
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 7 | 5 | 6 | 3 | 27 |
-| last60d | 2026-10-26 | 0 | 13 | 7 | 10 | 7 | 61 |
-| 90d | 2026-09-26 | 0 | 22 | 9 | 18 | 9 | 138 |
-| last180d | 2026-06-28 | 0 | 24 | 10 | 20 | 11 | 140 |
-| 360d | 2025-12-30 | 0 | 29 | 14 | 33 | 15 | 155 |
-| last720d | 2025-01-04 | 3 | 64 | 17 | 88 | 23 | 261 |
-
-## Distribution status
-
-Reported by **143** distros on [repology.org](https://repology.org/project/asciidoctor). **73** are ✅ on the latest upstream release, **62** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.0.26` | ✅ latest |
-| Debian 14 | `2.0.26` | ✅ latest |
-| Debian 13 | `2.0.23` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.0.26` | ✅ latest |
-| Ubuntu 24.04 LTS | `2.0.20` | ⚠️ outdated |
-| Arch | `2.0.26` | ✅ latest |
-| Homebrew | `2.0.26` | ✅ latest |
-| Fedora rawhide | `2.0.26` | ✅ latest |
-| Nix unstable | `2.0.26` | ✅ latest |
-| Void | `2.0.26` | ✅ latest |
-| Alpine edge | `2.0.26` | ✅ latest |
-| openSUSE Tumbleweed | `2.0.23` | ⚠️ outdated |
+| 30d | 2026-11-26 | 0 | 7 | 5 | 6 | 3 | 28 |
+| last60d | 2026-10-27 | 0 | 12 | 7 | 10 | 5 | 62 |
+| 90d | 2026-09-27 | 0 | 22 | 8 | 18 | 8 | 139 |
+| last180d | 2026-06-29 | 0 | 24 | 10 | 20 | 11 | 141 |
+| 360d | 2025-12-31 | 0 | 29 | 14 | 32 | 15 | 156 |
+| last720d | 2025-01-05 | 3 | 64 | 17 | 88 | 23 | 262 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for asciidoctor lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:43:18Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:38:44Z._
