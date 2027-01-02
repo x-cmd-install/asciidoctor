@@ -2,100 +2,100 @@ about:
   description: ":gem: A fast, open source text processor and publishing toolchain, written in Ruby, for converting AsciiDoc content to HTML 5, DocBook 5, and other formats."
   license: NOASSERTION
   homepage: https://asciidoctor.org
-  head: 0598445
+  head: 7e5e9b3
   archived: false
   latestVersion: "v2.0.26"
   latestRelease: "v2.0.26"
   latestPrerelease: "v2.0.0.rc.3"
-  collectedAt: 2027-01-01T06:32:03Z
+  collectedAt: 2027-01-02T05:52:55Z
 timeline:
   created: 2012-06-01
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2025-10-24
   lastRelease: 2025-10-24
   lastPrerelease: 2019-03-23
 popularity:
-  star: 5234
-  watcher: 109
-  fork: 860
+  star: 5235
+  watcher: 110
+  fork: 859
   release: 54
   contributor: 229
-  pullRequest: 1893
+  pullRequest: 1896
   issue: 2927
 language:
-  Ruby: 2209914
+  Ruby: 2212440
   CSS: 69881
   Gherkin: 34072
   JavaScript: 2186
   Shell: 2124
-totalBytes: 2318177
+totalBytes: 2320703
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 12
-    openPR: 8
-    closedIssue: 12
-    openIssue: 2
-    commit: 48
+    mergedPR: 14
+    openPR: 7
+    closedIssue: 13
+    openIssue: 1
+    commit: 52
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 17
-    openPR: 9
-    closedIssue: 16
-    openIssue: 2
-    commit: 77
+    mergedPR: 19
+    openPR: 8
+    closedIssue: 17
+    openIssue: 1
+    commit: 81
   last90d:
-    since: 2026-10-03
-    release: 0
-    mergedPR: 28
-    openPR: 11
-    closedIssue: 24
-    openIssue: 7
-    commit: 162
-  last180d:
-    since: 2026-07-05
+    since: 2026-10-04
     release: 0
     mergedPR: 30
-    openPR: 11
-    closedIssue: 28
-    openIssue: 8
-    commit: 164
-  last360d:
-    since: 2026-01-06
+    openPR: 10
+    closedIssue: 25
+    openIssue: 6
+    commit: 166
+  last180d:
+    since: 2026-07-06
     release: 0
-    mergedPR: 35
-    openPR: 15
+    mergedPR: 32
+    openPR: 10
+    closedIssue: 29
+    openIssue: 7
+    commit: 168
+  last360d:
+    since: 2026-01-07
+    release: 0
+    mergedPR: 37
+    openPR: 14
     closedIssue: 39
-    openIssue: 12
-    commit: 179
+    openIssue: 11
+    commit: 183
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 3
-    mergedPR: 70
-    openPR: 18
-    closedIssue: 95
-    openIssue: 20
-    commit: 285
+    mergedPR: 71
+    openPR: 17
+    closedIssue: 96
+    openIssue: 19
+    commit: 289
 total:
   release: 54
-  mergedPR: 1610
-  openPR: 54
-  closedIssue: 2342
-  openIssue: 585
-  commit: 5967
+  mergedPR: 1612
+  openPR: 53
+  closedIssue: 2346
+  openIssue: 581
+  commit: 5971
 ---
 path: /home/runner/.x-repo/github.com/asciidoctor/asciidoctor
-collectedAt: 2027-01-01T06:32:13Z
+collectedAt: 2027-01-02T05:53:01Z
 loc:
   Ruby:
-    code: 49312
-    comments: 5717
-    blanks: 7136
+    code: 49470
+    comments: 5640
+    blanks: 7130
     files: 87
   AsciiDoc:
-    code: 11966
+    code: 11968
     comments: 446
     blanks: 3951
     files: 177
@@ -180,9 +180,9 @@ loc:
     blanks: 71
     files: 2
 total:
-  code: 65520
-  comments: 6677
-  blanks: 11897
+  code: 65680
+  comments: 6600
+  blanks: 11891
   files: 318
 ---
 date: "2026-12-28"
