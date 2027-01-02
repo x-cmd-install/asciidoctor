@@ -14,12 +14,12 @@ x install asciidoctor
 
 ## Code insight
 
-Total: **65,516** lines of code across **282** files in the top 5 languages.
+Total: **65,676** lines of code across **282** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 49,312 | 5,717 | 7,136 | 87 |
-| AsciiDoc | 11,966 | 446 | 3,951 | 177 |
+| Ruby | 49,470 | 5,640 | 7,130 | 87 |
+| AsciiDoc | 11,968 | 446 | 3,951 | 177 |
 | Css | 2,625 | 8 | 474 | 6 |
 | Gherkin | 1,200 | 13 | 227 | 4 |
 | Rakefile | 118 | 14 | 17 | 8 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.0.26` (2025-10-24)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-02
 
 ## Popularity
 
-- **Stars**: 5,234 · **Forks**: 860 · **Open issues**: 2,927 · **Contributors**: 229
+- **Stars**: 5,235 · **Forks**: 859 · **Open issues**: 2,927 · **Contributors**: 229
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 1610 · **Open PRs**: 54 · **Closed issues**: 2342 · **Open issues**: 585 · **Commits**: 5967
+- **Releases**: 54 · **Merged PRs**: 1612 · **Open PRs**: 53 · **Closed issues**: 2346 · **Open issues**: 581 · **Commits**: 5971
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 12 | 8 | 12 | 2 | 48 |
-| last60d | 2026-11-02 | 0 | 17 | 9 | 16 | 2 | 77 |
-| 90d | 2026-10-03 | 0 | 28 | 11 | 24 | 7 | 162 |
-| last180d | 2026-07-05 | 0 | 30 | 11 | 28 | 8 | 164 |
-| 360d | 2026-01-06 | 0 | 35 | 15 | 39 | 12 | 179 |
-| last720d | 2025-01-11 | 3 | 70 | 18 | 95 | 20 | 285 |
+| 30d | 2026-12-03 | 0 | 14 | 7 | 13 | 1 | 52 |
+| last60d | 2026-11-03 | 0 | 19 | 8 | 17 | 1 | 81 |
+| 90d | 2026-10-04 | 0 | 30 | 10 | 25 | 6 | 166 |
+| last180d | 2026-07-06 | 0 | 32 | 10 | 29 | 7 | 168 |
+| 360d | 2026-01-07 | 0 | 37 | 14 | 39 | 11 | 183 |
+| last720d | 2025-01-12 | 3 | 71 | 17 | 96 | 19 | 289 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for asciidoctor lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:32:37Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:53:23Z._
